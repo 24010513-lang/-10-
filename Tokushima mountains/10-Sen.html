@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⛰️ 山岳10選リスト - 徳島の山岳 10選</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" style="color: white; text-decoration: none;">
+            <h1>徳島の山岳10選</h1>
+            <p>～ 絶景を楽しめる徳島の山々 ～</p>
+        </a>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="mountains.html">徳島の山について</a></li>
+            <li><a href="10-Sen.html">山岳 10選</a></li>
+            <li><a href="inquiry.html">お問い合わせ</a></li>
+        </ul>
+    </nav>
+    
+    <main class="container">
+        
+        <section id="rankings" class="content-section">
+            <h2>山岳 10選</h2>
+            <div class="item">
+                <img src="images/unnamed (1).jpg" alt="">
+                <p>剣山（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (2).jpg" alt="">
+                <p>太竜寺山（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (3).jpg" alt="">
+                <p>雲辺寺山（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (4).jpg" alt="">
+                <p>一の森（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (5).jpg" alt="">
+                <p>次郎笈（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (6).jpg" alt="">
+                <p>八面山（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (7).jpg" alt="">
+                <p>高越山（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (8).jpg" alt="">
+                <p>雲早山（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (9).jpg" alt="">
+                <p>日峰山（※画像はイメージです。）</p>
+            </div>
+            <div class="item">
+                <img src="images/unnamed (10).jpg" alt="">
+                <p>竜王山（※画像はイメージです。）</p>
+            </div>
+            <div id="mountain-list" class="mountain-grid">
+                </div>
+
+        </section>
+        
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 徳島の山岳 10選</p>
+    </footer>
+
+    <script src="10-Sen.html"></script>
+    <script src="10-Sen.html"></script>
+<script>
+    const mountainListSection = document.getElementById('mountain-list');
+
+    mountainData.forEach(mountain => {
+        const mountainCard = document.createElement('div');
+        mountainCard.className = 'image-card'; 
+        
+        // 🌟 画像を囲む <div class="card-image-wrapper"> が存在しているか確認 🌟
+        mountainCard.innerHTML = `
+            <div class="card-image-wrapper">
+                <img src="${mountain.image}" alt="${mountain.name}の画像" class="mountain-image">
+            </div>
+            
+            <div class="card-content">
+                <h2>${mountain.rank}. ${mountain.name}</h2> 
+                <button class="detail-btn">詳細を見る</button> 
+            </div>
+        `;
+        
+        mountainListSection.appendChild(mountainCard);
+    });
+</script>
+</body>
+</html>

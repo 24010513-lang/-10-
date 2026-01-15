@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⛰️ 徳島の山岳10選</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header class="site-header">
+        <h1>徳島の山岳10選</h1>
+        <p>～ 絶景を楽しめる徳島の山々 ～</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="mountains.html">徳島の山について</a></li>
+            <li><a href="10-Sen.html">山岳 10選</a></li>
+            <li><a href="inquiry.html">お問い合わせ</a></li>
+        </ul>
+    </nav>
+    
+    <main class="container">
+        
+        <section id="about" class="content-section">
+            <h2>当サイトについて</h2>
+            <p style="text-align: center;">このサイトでは徳島の山岳を10選紹介しています。</p>
+            <p style="text-align: center;">もし気になった山岳がありましたら、是非行ってみてください。</p>
+
+            <p style="text-align: center;">“This site introduces ten selected mountains in Tokushima.”</p>
+            <p style="text-align: center;">“If there is a mountain that interests you, please be sure to visit it.”</p>
+
+            <p style="text-align: center;">“本网站介绍了十座精选的德岛山岳。”</p>
+            <p style="text-align: center;">“如果有让您感兴趣的山岳，请一定去看看。”</p>
+
+            <p style="text-align: center;">“이 사이트에서는 도쿠시마의 산악을 10선으로 소개하고 있습니다.”</p>
+            <p style="text-align: center;">“관심이 가는 산이 있다면 꼭 한번 가보세요.”</p>
+
+        </section>
+
+       
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 徳島の山岳 10選</p>
+    </footer>
+
+    <script src="mountains.js"></script>
+    <script>
+        // mountains.jsで定義された mountainData を使ってHTMLを生成
+        const mountainListSection = document.getElementById('mountain-list');
+
+        mountainData.forEach(mountain => {
+            const mountainCard = document.createElement('div');
+            mountainCard.className = 'mountain-card';
+            
+            // カードの中身を作成
+            mountainCard.innerHTML = `
+                <h2>${mountain.rank}. ${mountain.name}</h2>
+                <div class="info-group">
+                    <p><strong>標高:</strong> ${mountain.height}m</p>
+                    <p><strong>所在地:</strong> ${mountain.location}</p>
+                    <p><strong>特徴:</strong> ${mountain.feature}</p>
+                </div>
+                <button class="detail-btn">詳細を見る</button>
+            `;
+            
+            mountainListSection.appendChild(mountainCard);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> お問い合わせ - 徳島の山岳 10選</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a href="index.html" style="color: white; text-decoration: none;">
+            <h1>徳島の山岳10選</h1>
+            <p>～ 絶景を楽しめる徳島の山々 ～</p>
+        </a>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="mountains.html">徳島の山について</a></li>
+            <li><a href="10-Sen.html">山岳 10選</a></li>
+            <li><a href="inquiry.html">お問い合わせ</a></li> 
+        </ul>
+    </nav>
+    
+    <main class="container">
+        
+        <section id="contact" class="content-section contact-form-section">
+            <h2>お問い合わせ</h2>
+            <p style="text-align: center; margin-bottom: 30px;">
+                当サイトへのご意見、掲載内容に関するお問い合わせは、以下のフォームよりお気軽にご連絡ください。<br>
+                （※ 印の項目は必須です。）
+            </p>
+            
+            <form action="#" method="POST" class="contact-form">
+                
+                <div class="form-group">
+                    <label for="name">お名前 ※</span></label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">メールアドレス ※</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">件名</label>
+                    <input type="text" id="subject" name="subject">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">お問い合わせ内容（ご感想、ご意見など）※</span></label>
+                    <textarea id="message" name="message" rows="7" required></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">送信する</button>
+            </form>
+        </section>
+        
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 徳島の山岳 10選</p>
+    </footer>
+</body>
+</html>
